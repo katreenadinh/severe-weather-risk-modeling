@@ -1,0 +1,35 @@
+﻿# Generated and source data
+data/raw/*
+!data/raw/README.md
+!data/raw/details/
+!data/raw/details/README.md
+!data/raw/fatalities/
+!data/raw/fatalities/README.md
+!data/raw/locations/
+!data/raw/locations/README.md
+data/processed/*
+!data/processed/README.md
+models/*
+!models/README.md
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# macOS and Windows files
+.DS_Store
+Thumbs.db
