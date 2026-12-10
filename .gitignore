@@ -1,5 +1,12 @@
-# Generated and source data
-data/raw/
+﻿# Generated and source data
+data/raw/*
+!data/raw/README.md
+!data/raw/details/
+!data/raw/details/README.md
+!data/raw/fatalities/
+!data/raw/fatalities/README.md
+!data/raw/locations/
+!data/raw/locations/README.md
 data/processed/
 models/
 
