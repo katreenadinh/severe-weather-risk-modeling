@@ -7,8 +7,10 @@ data/raw/*
 !data/raw/fatalities/README.md
 !data/raw/locations/
 !data/raw/locations/README.md
-data/processed/
-models/
+data/processed/*
+!data/processed/README.md
+models/*
+!models/README.md
 
 # Jupyter checkpoints
 .ipynb_checkpoints/
