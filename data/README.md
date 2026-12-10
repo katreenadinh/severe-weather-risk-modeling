@@ -11,8 +11,8 @@ When you run the notebooks, the pipeline automatically populates and reads from 
 ```text
 data/
 ├── raw/
-│   └── [raw_filename.csv]          # Automatically fetched in 01_data_cleaning.ipynb
+│   └── [raw_filename.csv]          # Fetched by notebooks/01_data_ingestion.ipynb
 └── processed/
-    └── [cleaned_filename.csv]  # Automatically generated and saved
+    └── events_clean.csv            # Written by notebooks/02_clean_and_merge.ipynb
 ```
 
