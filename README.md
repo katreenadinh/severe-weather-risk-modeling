@@ -2,6 +2,10 @@
 
 Predicting which NOAA-reported storm events reach a **high-damage** level of property loss, using only information about the storm itself (type, location, month, duration, and size measurements).
 
+## Demo Video
+
+- [Project Walkthrough Video](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=eac10b32-c95c-4031-a31c-b51e0059b9c0)
+
 ## Key results
 
 On held-out test years (2022 to 2024, 95,301 events, 3.4% high damage), gradient boosting reached an **average precision of 0.31**, against 0.14 for the best historical-rate baseline (type and state). The gain of 0.17 has a 95% interval of 0.15 to 0.20. At a cutoff chosen on 2020 to 2021 and then frozen, about 1 in 3 flagged events was high damage and 42% of high-damage events were flagged.
