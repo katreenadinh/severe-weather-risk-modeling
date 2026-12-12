@@ -2,6 +2,10 @@
 
 End-to-end severe weather risk modeling pipeline using NOAA Storm Events data (2015–2024).
 
+## Project Video
+
+- [Project Walkthrough Video](https://umsystem.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=eac10b32-c95c-4031-a31c-b51e0059b9c0)
+
 ## Project Structure
 
 ```text
